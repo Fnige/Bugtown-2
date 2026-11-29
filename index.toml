@@ -437,18 +437,8 @@ hash = "2aa588c0760e81c40fae4df29e14643ddb19d40474bf177206a8f687e70b953e"
 metafile = true
 
 [[files]]
-file = "mods/create-bitterballen.pw.toml"
-hash = "9f71440ec3bd67e75b3e1dfdb13514b7368493352f14ee9032991622ab40ee75"
-metafile = true
-
-[[files]]
 file = "mods/create-blueprinted.pw.toml"
 hash = "8672b89ef92a800bbee11ab6b8c6d6b02f08f3995f3785f51085d4c4d03d51d6"
-metafile = true
-
-[[files]]
-file = "mods/create-camber.pw.toml"
-hash = "148f3e43c3fff092fd2732b99d912a605a63d4b7d9441a7f15786abf094bc7f5"
 metafile = true
 
 [[files]]
@@ -502,16 +492,6 @@ hash = "08b447196d15f0f8fcc9401724fa3fe158c49f5568b7f479964e1018e6127187"
 metafile = true
 
 [[files]]
-file = "mods/create-electro-energetics-x-dye-depot.pw.toml"
-hash = "6eabdf1ad6c05a0ba591055b4d34df2cf831c022a77f91216a7ca3856691ca80"
-metafile = true
-
-[[files]]
-file = "mods/create-electro-energetics.pw.toml"
-hash = "d9da6eb607351b0667e98eca68ff3fe3e5106cded14cb9c089147528d2fc35bb"
-metafile = true
-
-[[files]]
 file = "mods/create-encased.pw.toml"
 hash = "219c8225dfb1dd6096c1324993545041be6f6afabecf069f5074b75e0394c33b"
 metafile = true
@@ -519,11 +499,6 @@ metafile = true
 [[files]]
 file = "mods/create-enchantable-machinery.pw.toml"
 hash = "ff95732644994b3b955de5b0c927b3caccce9d22c19e53b95da96b887cff2525"
-metafile = true
-
-[[files]]
-file = "mods/create-enchantment-industry.pw.toml"
-hash = "5f76bdf0fe120e62cc3ae298e911727fa45c70dd191fd9c2b213029c7601576c"
 metafile = true
 
 [[files]]
@@ -587,28 +562,8 @@ hash = "d1a7402cc94a8a857d380f68bb9a19d8981a2b3223068a53d9054e97232f4167"
 metafile = true
 
 [[files]]
-file = "mods/create-rail-grinding.pw.toml"
-hash = "96cb3a63a8cea76798153bfeeedab94d487210040a07b08c2df0e401ea85c137"
-metafile = true
-
-[[files]]
-file = "mods/create-railways-navigator.pw.toml"
-hash = "c0cb2bd911bed59edcc68e7c1e8e044acb51e791ff0d5f376138097def308cb6"
-metafile = true
-
-[[files]]
-file = "mods/create-ratatouille.pw.toml"
-hash = "d1160b7fd4395d2b1140c78791a6d974a9c804d17078d643cbb8f4d267505066"
-metafile = true
-
-[[files]]
 file = "mods/create-rolling-tones.pw.toml"
 hash = "ddef0dcf8688392f2466df8c2def631e31728ad178009431264958195c91aa14"
-metafile = true
-
-[[files]]
-file = "mods/create-security-program.pw.toml"
-hash = "fa055bd70b881f74c4e896c01d85a021f1298de584e5baabb3a86dd12130beb1"
 metafile = true
 
 [[files]]
@@ -699,11 +654,6 @@ metafile = true
 [[files]]
 file = "mods/deployer.pw.toml"
 hash = "05aa5be92317ffd1b69ecbaba4679c3000b3cbb5ed9019f68b07afa369d15e05"
-metafile = true
-
-[[files]]
-file = "mods/display-delight.pw.toml"
-hash = "063634f47239896738fe3c27d33e3449f6f69cdef4400e2852240b2acf5fdfab"
 metafile = true
 
 [[files]]
@@ -814,11 +764,6 @@ metafile = true
 [[files]]
 file = "mods/etched.pw.toml"
 hash = "e542594c75eddafc1b72baebc82aa65ce2d8d791bc0ace17c731760bf30360b4"
-metafile = true
-
-[[files]]
-file = "mods/expanded-delight.pw.toml"
-hash = "e0ad7cb6cf33d7958b7c9b7af321807190adf45ada89d65892fe2d437fe3024d"
 metafile = true
 
 [[files]]
@@ -1021,11 +966,6 @@ hash = "3e554dc66addcfd71cb63622490742566a640ff0ed45366814aa901945bb4ebc"
 metafile = true
 
 [[files]]
-file = "mods/joy-of-painting.pw.toml"
-hash = "5b21ffe8e89b5b31876365b950b2e44fe6d51f8e3d6d3f8c639174ed4f9f8c9c"
-metafile = true
-
-[[files]]
 file = "mods/junkyard-utils.pw.toml"
 hash = "5a8e9b65f1b5d1493432969dffaa3c72fdd5c2f382bbb49a959291f873ea9484"
 metafile = true
@@ -1116,16 +1056,6 @@ hash = "0d3683a8c533e1fb67bf0b1668089a322fc5f594f9610d441657378ab4f64383"
 metafile = true
 
 [[files]]
-file = "mods/luckys-blocky-siege.pw.toml"
-hash = "6e1a0b9d6cac23645bb11065f59b79803b1295d1b1a14e790db3f2a361ef776b"
-metafile = true
-
-[[files]]
-file = "mods/macaws-lights-and-lamps.pw.toml"
-hash = "87366a5d82152829103539d930ad9c0e8edbd5a917f65657db76f718f5296927"
-metafile = true
-
-[[files]]
 file = "mods/mannequins.pw.toml"
 hash = "0c53ddaaa2d828c91ea4f5fe920bf3935b48b4ee2507f9145225775a64a88669"
 metafile = true
@@ -1183,11 +1113,6 @@ metafile = true
 [[files]]
 file = "mods/necronomicon.pw.toml"
 hash = "f4e01222594116f7ebe3bd3908ae066550172eafb9a1ef383b277be569c38e45"
-metafile = true
-
-[[files]]
-file = "mods/nightlights.pw.toml"
-hash = "9b56c2c17c00dd51fffcbc5e5a59d2c325ed656e768365ae1a36f7692ffcd01e"
 metafile = true
 
 [[files]]
@@ -1261,11 +1186,6 @@ hash = "650330109d21831664d2ff597c7a90200eda69a1efaca4e9b0b6b6297ac3c364"
 metafile = true
 
 [[files]]
-file = "mods/pizza-delight.pw.toml"
-hash = "cf0bf63bfc6bc80ab6d5f910f7a230871d6b5fd4ce5aa3fdd0fc82382564addd"
-metafile = true
-
-[[files]]
 file = "mods/placebo.pw.toml"
 hash = "d94791108548d174758d587440c656f1a56884083fa3151bf90b515126482435"
 metafile = true
@@ -1283,11 +1203,6 @@ metafile = true
 [[files]]
 file = "mods/power-grid.pw.toml"
 hash = "22cf5579fbc67af2ac84358af3c390c6235fabd6cd6cc3828021349b588f4bdb"
-metafile = true
-
-[[files]]
-file = "mods/pretty-in-pink.pw.toml"
-hash = "47563beaf6073dabfb48c0acb465afd119b663b39fc4ad7e148079f4bfe1082a"
 metafile = true
 
 [[files]]
@@ -1415,11 +1330,6 @@ hash = "e312f9b01407aadff6d7a3b52d68e9d38f048e376cc6ceeb4789eaa6b1ad94cb"
 metafile = true
 
 [[files]]
-file = "mods/simple-radio.pw.toml"
-hash = "70f1224ac5fa901ea0d6466d096e80b310c3d1915bb4983e37189e89836de321"
-metafile = true
-
-[[files]]
 file = "mods/simple-snowy-fix-forge-fabric.pw.toml"
 hash = "3156744d34ca58861a58b6e82574ada7285db5fe54d024db27f08336491fda1b"
 metafile = true
@@ -1489,11 +1399,6 @@ hash = "fd7473a15dd771e7a7f53159840799afffc62dda2abc4ee95d7ee0cbeac569b2"
 metafile = true
 
 [[files]]
-file = "mods/some-assembly-required.pw.toml"
-hash = "04f06b630fb9479786c6b86696af543d7108b3dba50f651437c865d02e773a0f"
-metafile = true
-
-[[files]]
 file = "mods/sooty-chimneys.pw.toml"
 hash = "924b292f54a9a8c7196773b03e1f503a0eb70af4c0aa06a02bfb6c8f4617c660"
 metafile = true
@@ -1544,11 +1449,6 @@ hash = "e9f37eb4b771b2eaf99452bfd94c1b202f2a2bc057d41bde404eea02ac76a8c4"
 metafile = true
 
 [[files]]
-file = "mods/sushigocrafting.pw.toml"
-hash = "97b6f916feccb087d50c87e10b1b847d82fc80b072d44106a752a182ddc57305"
-metafile = true
-
-[[files]]
 file = "mods/swinging-lanterns.pw.toml"
 hash = "c6d3f96dfbe81f438e1ab7f4f3ebe44341c5c766ddccefa051adb96aa09c1f02"
 metafile = true
@@ -1561,11 +1461,6 @@ metafile = true
 [[files]]
 file = "mods/the-block-box.pw.toml"
 hash = "34e8d5d17a485e43e5a89bccad58c267dd62755bf43901c33bccf15ae4ea8723"
-metafile = true
-
-[[files]]
-file = "mods/the-rivets.pw.toml"
-hash = "71f4311d1b658d0042aa6cbecd1d0e6a810e88c8ec04977b74776949d9568e7a"
 metafile = true
 
 [[files]]
