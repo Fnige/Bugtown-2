@@ -336,7 +336,7 @@ metafile = true
 
 [[files]]
 file = "mods/controlling.pw.toml"
-hash = "65c8086d2ec3d39acc7bd36c7a0306ccc43b602b38fa07d13291bc478ef7dfff"
+hash = "457183ffa57dbc41080df031a87117e511b6d5fa5c488bf21bbd2c02cb0c919b"
 metafile = true
 
 [[files]]
@@ -465,7 +465,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-connected.pw.toml"
-hash = "6ac362d60bc8b13e03a5b6b9cdf9c7676f65d3e89e87c66f18514e7ee164cdb0"
+hash = "9a8d8543f796a15a67f2e03acb9395cda6eadfe6d6a69a0e5cf479c60b3245ff"
 metafile = true
 
 [[files]]
@@ -660,7 +660,7 @@ metafile = true
 
 [[files]]
 file = "mods/deployer.pw.toml"
-hash = "05aa5be92317ffd1b69ecbaba4679c3000b3cbb5ed9019f68b07afa369d15e05"
+hash = "673255912b8f37bbf2627b6888945c91a2d0933ae2d12442e1852dc7e36d02fd"
 metafile = true
 
 [[files]]
@@ -705,7 +705,7 @@ metafile = true
 
 [[files]]
 file = "mods/dye-the-world.pw.toml"
-hash = "cf2a8081b63551ddfe4a41fde8341e77d096e762f6f310935e9eccf460c4fe29"
+hash = "6dab7772e487b50fbca5e3a0d0c62ce2ad3950e493921730cfcbf1728b189af0"
 metafile = true
 
 [[files]]
@@ -795,7 +795,7 @@ metafile = true
 
 [[files]]
 file = "mods/extra-gauges.pw.toml"
-hash = "4c05f6744be64d47634fbd906b1502ec6ba7ce9becf473cc8db882922716b620"
+hash = "0a9dd2a94da8c6577d4317536217b1276137c596cc379c70110ff748068d0278"
 metafile = true
 
 [[files]]
@@ -964,7 +964,7 @@ metafile = true
 
 [[files]]
 file = "mods/jei.pw.toml"
-hash = "4edc0d9bfec9474920bfd58ae68989cbc3bef97650d679c2b49413b90ea7d0f6"
+hash = "ceae33d762a9e4d3fda14f576fec5d00f93983cbfdee6aef27fe24e009937d78"
 metafile = true
 
 [[files]]
@@ -1099,7 +1099,7 @@ metafile = true
 
 [[files]]
 file = "mods/modernfix.pw.toml"
-hash = "ef65836e005bd42a0f40df30a94eba1ad7ee5ed3194b11eafbeadc64edb44252"
+hash = "8eab9f6fec8c18bea930589bb4f2c65406092f503bed2f96c5c1ad7885dfdebc"
 metafile = true
 
 [[files]]
@@ -1249,7 +1249,7 @@ metafile = true
 
 [[files]]
 file = "mods/repackaged.pw.toml"
-hash = "55a6245d3b767ba1d0120f83c00a6e1732bdcd166eb4b943e44418980760f090"
+hash = "85333fe58e281ecbf2abe22869060770e21ac5ecbdcd06d8bb18a4c58599b06b"
 metafile = true
 
 [[files]]
@@ -1527,7 +1527,7 @@ metafile = true
 
 [[files]]
 file = "mods/vb-compat.pw.toml"
-hash = "19305224fb7e261381a1fbbd32e4a00cf8d9f13f151208006b7b4adbfcd195aa"
+hash = "5e33fbf3bf6648685aaf04b416f33fade22ba486a299b4bb49d0c1ea94e2a08d"
 metafile = true
 
 [[files]]
@@ -1542,7 +1542,7 @@ metafile = true
 
 [[files]]
 file = "mods/vista_tv.pw.toml"
-hash = "05cdd0d0911ddbc8607db7a9bd1260d5ff5e55df46d8e943a9f1de53806e479c"
+hash = "ca0b0a3fd570a7aeb5b8d3d0d1d4e704de2bded2d692bb1702f8c8c03aa612ab"
 metafile = true
 
 [[files]]
