@@ -304,11 +304,6 @@ hash = "75181b55e0407d1fca1e2f346c6501f919f5109545990ddfb66db9cd1b771f8a"
 metafile = true
 
 [[files]]
-file = "mods/collapsing-caves.pw.toml"
-hash = "93a002c2f055830959e1e24323b2afe17fcf1ced6981eedbfb8e1a787cdd31bf"
-metafile = true
-
-[[files]]
 file = "mods/collective.pw.toml"
 hash = "3e331904b85935623be0af57b1bd308778a6568e7a0556ef6f8c644b4380d864"
 metafile = true
