@@ -54,7 +54,7 @@ hash = "9108ac216ea6898e165dd77c2e613d0b093a33bf660a2b1ee92d67019235cd68"
 
 [[files]]
 file = "kubejs/server_scripts/main.js"
-hash = "dae099ae3be7f033c0c190ee8c3b023b42f6b235d9d0591be5926e8435dbd67f"
+hash = "12087a6af0675ebfc9c7073e205efabf016323ccf9d0f5683c365a30db5e18bc"
 
 [[files]]
 file = "kubejs/startup_scripts/main.js"
