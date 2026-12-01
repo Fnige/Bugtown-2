@@ -17,6 +17,10 @@ file = "config/simpleclouds-client.toml"
 hash = "ce7a8e28b16420db037048a9898e82e90cfe01c4291c6b94cf9412bf268c20ad"
 
 [[files]]
+file = "config/unlockedvoidsea-server.toml"
+hash = "a88d36d5e6e7db041063ef2854f6f9da6bdb3c3ae61b7f1abb0fd19975978f3e"
+
+[[files]]
 file = "kubejs/README.txt"
 hash = "989f3737ae4621b8ff6730bce4cbeeee756921e7e510e0c281c8a350501d98af"
 
@@ -1010,6 +1014,11 @@ metafile = true
 [[files]]
 file = "mods/kotlin-for-forge.pw.toml"
 hash = "52be2f8af37fa9a10f817b3a676e56c9cdf33a3632048d8e922312878244b794"
+metafile = true
+
+[[files]]
+file = "mods/kubejs-create.pw.toml"
+hash = "531aa276b74eabc24566c57412527767238c74ee16b9c646dff511f56dba990c"
 metafile = true
 
 [[files]]
