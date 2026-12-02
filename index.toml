@@ -583,11 +583,6 @@ hash = "7e6cdbf3b08697812e6954426b5e1aa8f3159d48e5b63913d2814a54f62d52dc"
 metafile = true
 
 [[files]]
-file = "mods/create-stabilized.pw.toml"
-hash = "0ed7622468f80df6e4a5e72e7eda1cb87909f4f5c55a2ee149a2c027f8966f39"
-metafile = true
-
-[[files]]
 file = "mods/create-tracks-plus.pw.toml"
 hash = "b5d7bf5c707e49e0ad5f266fc440ad6bdfeb86c2774e9b3574ea17c35d33082d"
 metafile = true
@@ -1122,11 +1117,6 @@ hash = "6bc414cc0f2d4c078fe83f384d786343f701f371d657c5279b5b0df1595804bd"
 metafile = true
 
 [[files]]
-file = "mods/natural-waters.pw.toml"
-hash = "1157507323276831aedd133e382bd5c1498568afb4b5dbf0956b438d678787e5"
-metafile = true
-
-[[files]]
 file = "mods/necronomicon.pw.toml"
 hash = "f4e01222594116f7ebe3bd3908ae066550172eafb9a1ef383b277be569c38e45"
 metafile = true
@@ -1372,11 +1362,6 @@ metafile = true
 [[files]]
 file = "mods/slice-and-dice.pw.toml"
 hash = "3c24accda8011a6a5e04c49c40e39617bb04ab3a549d8f2e8180d3246fddac39"
-metafile = true
-
-[[files]]
-file = "mods/smooth-skies.pw.toml"
-hash = "a118ed58955f9bc6a9367690818520e96f11b94b2067440bed55300139fc0988"
 metafile = true
 
 [[files]]
