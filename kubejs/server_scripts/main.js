@@ -18,8 +18,9 @@ ServerEvents.recipes(event => {
 		event.remove({ id: 'bits_n_tracks:alesrr_head' })
 		event.remove({ id: 'bits_n_tracks:hanahaki_head' })
 		event.remove({ id: 'bits_n_tracks:special_thanks_head' })
-		event.remove({ id: 'simulated:sequenced_assembly/engine_assembly' })
-		
+		event.remove({ id: 'simulated:sequenced_assembly/engine_assembly' }) // fail chance lowered with custom recipe
+		event.remove({ id: 'linearbearing:magnetic_port' }) // replaced with custom recipe
+		event.remove({ id: 'simulated:redstone_magnet' }) // replaced with custom recipe
 
 
 		// add Create Encased valve recipes
@@ -36,6 +37,40 @@ ServerEvents.recipes(event => {
 		createValve( 'createcasing:andesite_valve_handle', '#c:plates/andesite_alloy' )
 		createValve( 'createcasing:zinc_valve_handle', '#c:plates/zinc' )
 		createValve( 'createcasing:brass_valve_handle', '#c:plates/brass' )
+
+
+		// make linearbearing:magnetic_port require magnets
+		event.shaped(
+		Item.of('linearbearing:magnetic_port'),
+			[
+				' A ',
+				'BCB',
+				' D '
+			],
+			{
+				A: 'createcasing:industrial_iron_sheet',
+				B: 'simulated:redstone_magnet',
+				C: 'create:andesite_casing',
+				D: 'create:shaft'
+			}
+		)
+
+
+		// make simulated:redstone_magnet require magnets
+		event.shaped(
+		Item.of('simulated:redstone_magnet'),
+			[
+				'ABA',
+				'CDC',
+				'ABA'
+			],
+			{
+				A: 'create:copper_sheet',
+				B: 'spelunkery:raw_magnetite',
+				C: 'minecraft:redstone',
+				D: 'create:industrial_iron_block'
+			}
+		)
 
 
 		// increase output of compression molding recipe for chains
@@ -127,10 +162,13 @@ ServerEvents.recipes(event => {
 		})
 
 
-		// add recipe for NML wooden platform step (commented out because this doesnt work and its late and i just want to commit all of this stuff, the dev of universal sawmills sucks and refuses to put a 1 line kubejs example codeblock in the readme)
-//		event.woodcutting( 'nomansland:wooden_platform_step', 'minecraft:logs', 6 )
-//		event.woodcutting( 'nomansland:wooden_platform_step', 'minecraft:planks', 2 )
+		// add recipe for nomansland:wooden_platform_step
+		event.shapeless(Item.of( 'nomansland:wooden_platform_step', 2),['nomansland:wooden_platform_stairs'])
+
+
+
 })
+
 
 
 //arf
@@ -142,6 +180,7 @@ ServerEvents.tags('item', event => {
 		// removing things
 		
 })
+
 
 
 //squawk
