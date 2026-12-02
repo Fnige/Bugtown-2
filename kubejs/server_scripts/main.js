@@ -21,19 +21,23 @@ ServerEvents.recipes(event => {
 		event.remove({ id: 'simulated:sequenced_assembly/engine_assembly' }) // fail chance lowered with custom recipe
 		event.remove({ id: 'linearbearing:magnetic_port' }) // replaced with custom recipe
 		event.remove({ id: 'simulated:redstone_magnet' }) // replaced with custom recipe
+		event.remove({ id: 'gnkinetics:crafting/large_magnet_gear' })
+		event.remove({ id: 'gnkinetics:crafting/magnet_gear' })
+
+
 
 
 		// add Create Encased valve recipes
 		const createValve = (output, valveMaterial) => {
-				event.shaped(output, [
-						'BBB',
-						' A '
-				], {
-						A: 'create:andesite_alloy',
-						B: valveMaterial
-				})
+			event.shaped(output, [
+					'BBB',
+					' A '
+			],
+			{
+					A: 'create:andesite_alloy',
+					B: valveMaterial
+			})
 		}
-		
 		createValve( 'createcasing:andesite_valve_handle', '#c:plates/andesite_alloy' )
 		createValve( 'createcasing:zinc_valve_handle', '#c:plates/zinc' )
 		createValve( 'createcasing:brass_valve_handle', '#c:plates/brass' )
@@ -58,7 +62,7 @@ ServerEvents.recipes(event => {
 
 		// make simulated:redstone_magnet require magnets
 		event.shaped(
-		Item.of('simulated:redstone_magnet'),
+		Item.of('simulated:redstone_magnet' ),
 			[
 				'ABA',
 				'CDC',
@@ -73,27 +77,58 @@ ServerEvents.recipes(event => {
 		)
 
 
-		// increase output of compression molding recipe for chains
-		event.custom({
-				"type": "createdieselgenerators:compression_molding",
-				"ingredients": [
-						{
-								"tag": "c:nuggets/iron"
-						},
-						{
-								"tag": "c:nuggets/iron"
-						},
-						{
-								"tag": "c:nuggets/iron"
-						}
-				],
-				"mold": "createdieselgenerators:chain",
-				"results": [
-						{
-								"id": "minecraft:chain"
-						}
-				]
-		})
+		// make gnkinetics:large_magnet_gear require magnets
+		event.shaped(
+		Item.of('gnkinetics:large_magnet_gear' ),
+			[
+				' A ',
+				'BCB',
+				' A '
+			],
+			{
+				A: 'spelunkery:raw_magnetite',
+				B: 'create:transmitter',
+				C: ['gnkinetics:large_industrial_gear','gnkinetics:shaftless_large_industrial_gear']
+			}
+		)
+
+
+		// make gnkinetics:magnet_gear require magnets
+		event.shapeless(
+		Item.of('gnkinetics:magnet_gear' ),
+			[
+				['gnkinetics:industrial_gear','gnkinetics:shaftless_industrial_gear'],
+				'create:transmitter',
+				'spelunkery:raw_magnetite'
+			]
+		)
+
+
+		// increase output of compression molding recipe for chains and add an option for using zinc
+		const chainMolding = (input) => {
+			event.custom({
+					"type": "createdieselgenerators:compression_molding",
+					"ingredients": [
+							{
+									"tag": input
+							},
+							{
+									"tag": input
+							},
+							{
+									"tag": input
+							}
+					],
+					"mold": "createdieselgenerators:chain",
+					"results": [
+							{
+									"id": "minecraft:chain"
+							}
+					]
+			})
+		}
+		chainMolding( "c:nuggets/iron" )
+		chainMolding( "c:nuggets/zinc" )
 
 
 		// increase success chance for engine assembly
