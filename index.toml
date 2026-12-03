@@ -5,12 +5,20 @@ file = "config/asynclogger.toml"
 hash = "62a6005ca41d29343dcf02933f74707773492157d32867e60bd366d568dc62ec"
 
 [[files]]
+file = "config/config.toml"
+hash = "b6917b7da1405519de4ba32e71f1c8879a6208bc0e4f4841254685a140097e48"
+
+[[files]]
 file = "config/createbiggervaults-common.toml"
 hash = "ec0f77060a6d6fd4ae330a109367262ddc0ac6f786ccd811a2353686b4b2f484"
 
 [[files]]
 file = "config/openloader/data/figuracombat_datapack.zip"
 hash = "4345cadae4eadfa0b1a7c549808241dd20a2eb149fa8aefbabc23fe285756c2f"
+
+[[files]]
+file = "config/openloader/packs/dndecorfix.zip"
+hash = "995515fae6e4e8a618b0e7ced93fcbfc172a9d35804f341f2203568b740d3485"
 
 [[files]]
 file = "config/simpleclouds-client.toml"
@@ -1359,10 +1367,6 @@ metafile = true
 file = "mods/simulated-copycats.pw.toml"
 hash = "d51634fccfc5064d7f60f8863ba9b83c489d8e62e68f5d431f7c9fa7434a4c98"
 metafile = true
-
-[[files]]
-file = "mods/simulatedhoses-0.1.0-alpha.jar"
-hash = "6b46ef0f06e978541f80df8a791f7f5e55c16c252686174483bcbad8929e9da9"
 
 [[files]]
 file = "mods/simulatedhoses.pw.toml"
