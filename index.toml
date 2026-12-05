@@ -5,12 +5,20 @@ file = "config/asynclogger.toml"
 hash = "62a6005ca41d29343dcf02933f74707773492157d32867e60bd366d568dc62ec"
 
 [[files]]
+file = "config/config.toml"
+hash = "b6917b7da1405519de4ba32e71f1c8879a6208bc0e4f4841254685a140097e48"
+
+[[files]]
 file = "config/createbiggervaults-common.toml"
 hash = "ec0f77060a6d6fd4ae330a109367262ddc0ac6f786ccd811a2353686b4b2f484"
 
 [[files]]
 file = "config/openloader/data/figuracombat_datapack.zip"
 hash = "4345cadae4eadfa0b1a7c549808241dd20a2eb149fa8aefbabc23fe285756c2f"
+
+[[files]]
+file = "config/openloader/packs/dndecorfix.zip"
+hash = "995515fae6e4e8a618b0e7ced93fcbfc172a9d35804f341f2203568b740d3485"
 
 [[files]]
 file = "config/simpleclouds-client.toml"
@@ -54,7 +62,7 @@ hash = "9108ac216ea6898e165dd77c2e613d0b093a33bf660a2b1ee92d67019235cd68"
 
 [[files]]
 file = "kubejs/server_scripts/main.js"
-hash = "748c92345ccc344133087a9f99fc10db5252ef0488ca5dc317f8c8137b1548c9"
+hash = "f2b3b7f2749c340017699c7aad2a338f8baf1cf3ecd1540f9849fb90ec33c218"
 
 [[files]]
 file = "kubejs/startup_scripts/main.js"
@@ -458,6 +466,11 @@ hash = "3752b1dcdfebbb1e79c97c847095153155d64636576a9c0ac11ffa6506c62922"
 metafile = true
 
 [[files]]
+file = "mods/create-coasters-simulated.pw.toml"
+hash = "d5ec31a858ce86144784a0b35bd6ce390a5066aa8c3dfae986602620df5afbb4"
+metafile = true
+
+[[files]]
 file = "mods/create-compact-flap.pw.toml"
 hash = "8357524fb98d75ce1c11e1385744c1e4897ac0551c81f60ae437e5a52ed8d995"
 metafile = true
@@ -545,6 +558,11 @@ metafile = true
 [[files]]
 file = "mods/create-more-parallel-pipes.pw.toml"
 hash = "fe642f391d1da67b5308987fb8ed3f4e1914d92bb181d8c05c6f5635e886b635"
+metafile = true
+
+[[files]]
+file = "mods/create-multiplanar-crafters.pw.toml"
+hash = "e61621adc1cbb64ea6fa07d2df816ca0972efbeddc3bb85f4f42e6fa3db21540"
 metafile = true
 
 [[files]]
@@ -1346,8 +1364,9 @@ hash = "d51634fccfc5064d7f60f8863ba9b83c489d8e62e68f5d431f7c9fa7434a4c98"
 metafile = true
 
 [[files]]
-file = "mods/simulatedhoses-0.1.0-alpha.jar"
-hash = "6b46ef0f06e978541f80df8a791f7f5e55c16c252686174483bcbad8929e9da9"
+file = "mods/simulatedhoses.pw.toml"
+hash = "692883085734a08247e4ffddf6dca2adb0843fc12307cf6d8f2fd2aede7a765d"
+metafile = true
 
 [[files]]
 file = "mods/slag-n-embers.pw.toml"
@@ -1477,6 +1496,11 @@ metafile = true
 [[files]]
 file = "mods/transmog.pw.toml"
 hash = "882158c17af560d7798e85bee9b34c4665e5b2497d677574b48ef8edecd82ade"
+metafile = true
+
+[[files]]
+file = "mods/trashslot.pw.toml"
+hash = "c1e0c805d5ccd49535a6820aa8a2461a516437f90312fcadd393f928e3ce7bf2"
 metafile = true
 
 [[files]]
