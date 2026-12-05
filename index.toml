@@ -1057,11 +1057,6 @@ hash = "51e129832b04acd57da470fc41725bad5e101b6a6b1d4901fd8ea7a92b14e13d"
 metafile = true
 
 [[files]]
-file = "mods/loconautics.pw.toml"
-hash = "310b6b4073500a52c4f5162d6808b8e3153b1d48de665782e7adfedc88985e9b"
-metafile = true
-
-[[files]]
 file = "mods/lootr.pw.toml"
 hash = "0d3683a8c533e1fb67bf0b1668089a322fc5f594f9610d441657378ab4f64383"
 metafile = true
