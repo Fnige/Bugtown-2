@@ -1,13 +1,13 @@
 name = "Create: Packagers PSI Compat"
-filename = "packagerspsic-1.0.0.jar"
+filename = "packagerspsic-1.0.1.jar"
 side = "server"
 
 [download]
-url = "https://cdn.modrinth.com/data/MAWWVb2i/versions/e7XZY6Md/packagerspsic-1.0.0.jar"
+url = "https://cdn.modrinth.com/data/MAWWVb2i/versions/8w43nCQ5/packagerspsic-1.0.1.jar"
 hash-format = "sha512"
-hash = "5891c791e8764d5d1e572609e3e58a7798a416db37aa6b0be39e73d94c0128f19ab28477a85bdc3fa3c1f3fc162b34c3a3872dc9dc1ca0e89898b6f6a757df65"
+hash = "bf772dcc41ff2a89cf96a1c8c045b39e387ced27a1d78808be6d684825bd61eb0def816a9889583854b2d23cb3c4c60322c857efd67541e50af5c244b8ba2084"
 
 [update]
 [update.modrinth]
 mod-id = "MAWWVb2i"
-version = "e7XZY6Md"
+version = "8w43nCQ5"

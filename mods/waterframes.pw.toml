@@ -1,13 +1,13 @@
 name = "WATERFrAMES: Multimedia Displays"
-filename = "waterframes-NEOFORGE-mc1.21.1-v3.0.0-alpha.1.jar"
+filename = "waterframes-NEOFORGE-mc1.21.1-v3.0.0-alpha.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/eBzFuVTM/versions/3q7i6sG3/waterframes-NEOFORGE-mc1.21.1-v3.0.0-alpha.1.jar"
+url = "https://cdn.modrinth.com/data/eBzFuVTM/versions/k9CuyOlM/waterframes-NEOFORGE-mc1.21.1-v3.0.0-alpha.2.jar"
 hash-format = "sha512"
-hash = "ca827ee89a5861b5cc51c8b8cb4871365d9daf8ac7be993f0bd70f3193e02ebe41a18e4f1435fe8d4e448bc1d867f81ad04ee346ec10b10db0897bca9a8cea0b"
+hash = "d9cb3396a0a33317d8622a21425e85a25792492457edd6f38235094b0b20a310fe07cfd90ea368307b897d6684e5eaac2688be6bcd5f7e9a42d1bb829cc0bd35"
 
 [update]
 [update.modrinth]
 mod-id = "eBzFuVTM"
-version = "3q7i6sG3"
+version = "k9CuyOlM"

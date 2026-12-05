@@ -103,7 +103,7 @@ metafile = true
 
 [[files]]
 file = "mods/amendments.pw.toml"
-hash = "f07d8242b916990eb13228792d6aa7c2559b9661c754eb2a518a79864ccac503"
+hash = "c2fb51dbf87b9d684fb3ce3a09bb15d210f8d65bd113e9de0e4d72ac36bf8a11"
 metafile = true
 
 [[files]]
@@ -163,7 +163,7 @@ metafile = true
 
 [[files]]
 file = "mods/balm.pw.toml"
-hash = "fc8954e0d3fa66b917d2c84ee04d07b073a9eb6f719d09e1ff85527c1d61a10e"
+hash = "a680f13dea4ffe89f04607877ea30ed670097500ca16ecbfaa72af8b4f547ea7"
 metafile = true
 
 [[files]]
@@ -333,7 +333,7 @@ metafile = true
 
 [[files]]
 file = "mods/contraption-lights-compat.pw.toml"
-hash = "7df1a9480e1fd45205584151c0527cfa98f3bf3d482b8afd86e5c54e638d4832"
+hash = "23a786fbdd15b66cc8eb1c9f482c825dddc85d504b3008ff7ce916c9c00785f1"
 metafile = true
 
 [[files]]
@@ -537,7 +537,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-lightworks.pw.toml"
-hash = "ec555ab73ea16b5944fe57a7ceec6e2f337156935ab56acf9aa2bc28a692f522"
+hash = "ea3330185a8a49a705b55695d2b618fc51b749fa011c6de93f19d7ae823e5858"
 metafile = true
 
 [[files]]
@@ -597,7 +597,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-smart-bounds.pw.toml"
-hash = "7e6cdbf3b08697812e6954426b5e1aa8f3159d48e5b63913d2814a54f62d52dc"
+hash = "14eb7272af04fb3d4a3a5cd93455e245a40e438c9e7fb1b762c8bfda6d8b5576"
 metafile = true
 
 [[files]]
@@ -677,12 +677,12 @@ metafile = true
 
 [[files]]
 file = "mods/deployer.pw.toml"
-hash = "673255912b8f37bbf2627b6888945c91a2d0933ae2d12442e1852dc7e36d02fd"
+hash = "866ac076b69a26d77b0d245bc1f280eaf14d447f4af12c8dff4018b258b9046f"
 metafile = true
 
 [[files]]
 file = "mods/distanthorizons.pw.toml"
-hash = "6d37de7b436e094a7834d51b5d9d803653ab445e1041853f32a61599b054c7bf"
+hash = "94a7afefded7873f6e6d3ec754945af791e5d3773fd9bce6b98d0d2795c36e17"
 metafile = true
 
 [[files]]
@@ -692,7 +692,7 @@ metafile = true
 
 [[files]]
 file = "mods/dragonlib.pw.toml"
-hash = "2457cd418092e602c040441a24651ce013b316659ea89ce4934e1dc79df620a1"
+hash = "540a2bd156c2bc684915b3b58859ab90fa73233449fa39fb8f051055b6ed4757"
 metafile = true
 
 [[files]]
@@ -722,7 +722,7 @@ metafile = true
 
 [[files]]
 file = "mods/dye-the-world.pw.toml"
-hash = "6dab7772e487b50fbca5e3a0d0c62ce2ad3950e493921730cfcbf1728b189af0"
+hash = "a2bf72790a4be17b2f577655e43f11b6325974e69cfc14a4d65480b5ad93416d"
 metafile = true
 
 [[files]]
@@ -852,7 +852,7 @@ metafile = true
 
 [[files]]
 file = "mods/field-guide.pw.toml"
-hash = "6bb4baf56e02a2a951d60799aa75696a64b901854431f2016d831dd64f8f86b7"
+hash = "64fd28d0796952ecef05d3c755a71749b8f418a31c1f069ceb3bc7264a50fddf"
 metafile = true
 
 [[files]]
@@ -896,7 +896,7 @@ metafile = true
 
 [[files]]
 file = "mods/fusion-connected-textures.pw.toml"
-hash = "108739f2fdaa6a885a3217ae692b2521ab10b8e71fa1222c67274ea0562649a5"
+hash = "ed3ea4a28a0e9c706c4d69a9cec0211caa51883068a9df631c53176fc06a4096"
 metafile = true
 
 [[files]]
@@ -911,7 +911,7 @@ metafile = true
 
 [[files]]
 file = "mods/geckolib.pw.toml"
-hash = "90c779c96cbee752edc819258caaa6912d8decaff4befc66a0ec170b24a3fdd1"
+hash = "496f96a4d4ed8abaf356094ca3622022c1666453c32248262d7ef79973b10329"
 metafile = true
 
 [[files]]
@@ -926,12 +926,12 @@ metafile = true
 
 [[files]]
 file = "mods/immersive-overlays.pw.toml"
-hash = "f749b285b2ef2b2fe470c6fdbce03bc46970101f61dac6560af02b9cc1619171"
+hash = "73fc78e74e74573f98ce846139eb3ea66892a9a29d2980074ecea82498ee193a"
 metafile = true
 
 [[files]]
 file = "mods/immersive-paintings.pw.toml"
-hash = "53bf2dc4b6a32f8feb4aa56b53f16ef01892a25b0acaf992366f178424d3b9e8"
+hash = "1724d65ad67f1201ecb5814c495eb4d4d69e4dd446d6ce18d9249379ee5e8581"
 metafile = true
 
 [[files]]
@@ -1011,7 +1011,7 @@ metafile = true
 
 [[files]]
 file = "mods/kiwi.pw.toml"
-hash = "84f4b09b7ef3ef75478cfa6d126951958444d612375c99b1c4e7e6bdbef28c1c"
+hash = "2dd4bc415aeb9298b8ac5561f5de0704780947d0aa4fb5fc18ef0fa31ba5c678"
 metafile = true
 
 [[files]]
@@ -1121,7 +1121,7 @@ metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "f1bfac09f701fe8ac07b10bfc3c811e951611c770cd62b4d8b60eb4ead939ef6"
+hash = "4023d2b03e2aa543ea666bfdb12fbaa81d921ce1098f12313fcb7a0b15362acd"
 metafile = true
 
 [[files]]
@@ -1181,7 +1181,7 @@ metafile = true
 
 [[files]]
 file = "mods/packagerspsic.pw.toml"
-hash = "b7434a2da8f6c68e3e77e7288d19d979dbd97cec43e827e86be2270b70a7741e"
+hash = "db8e09881fc475a19e6bd6090425aa102076a4b8b7ebec9a406b4502bd7e9150"
 metafile = true
 
 [[files]]
@@ -1435,7 +1435,7 @@ metafile = true
 
 [[files]]
 file = "mods/starcatcher.pw.toml"
-hash = "4e5d0aaa6f9dee74886f345cf81ece00adbf8a4598644b99f73ca15537c2a8ac"
+hash = "58db4f5a7dbd0fe4f9b4a4ee8263b5548cb113bea8918798c6b42ee9da1a6a92"
 metafile = true
 
 [[files]]
@@ -1465,7 +1465,7 @@ metafile = true
 
 [[files]]
 file = "mods/swinging-lanterns.pw.toml"
-hash = "c6d3f96dfbe81f438e1ab7f4f3ebe44341c5c766ddccefa051adb96aa09c1f02"
+hash = "11f3954d9c1e7ab496fdf2a61b2497b6757c55d344c2c974f329c5683e784607"
 metafile = true
 
 [[files]]
@@ -1480,7 +1480,7 @@ metafile = true
 
 [[files]]
 file = "mods/titanium.pw.toml"
-hash = "8eaa1a0c007e003170d2b660a3be1a8e9597005109e3024dcdbc95933fdb0f7c"
+hash = "5470216185196c191b399caccd0d2f6f3c49325b04500b170aa6cb75d639dd19"
 metafile = true
 
 [[files]]
@@ -1490,7 +1490,7 @@ metafile = true
 
 [[files]]
 file = "mods/tradeworks.pw.toml"
-hash = "be1ac9fe5e8e36cf4f51f859fb31eb6c017d8031d09f5b15e922c8ee6691febd"
+hash = "6ed475d3d2ca202170ae1c05b91acf0ceb9b30f32edb21df0b5d6d9f837fedf4"
 metafile = true
 
 [[files]]
@@ -1555,7 +1555,7 @@ metafile = true
 
 [[files]]
 file = "mods/vista_tv.pw.toml"
-hash = "ca0b0a3fd570a7aeb5b8d3d0d1d4e704de2bded2d692bb1702f8c8c03aa612ab"
+hash = "dd13669d249e3618292a99bb93ca6d2e8b8302d1d2ff8e3e23645e367837821a"
 metafile = true
 
 [[files]]
@@ -1570,17 +1570,17 @@ metafile = true
 
 [[files]]
 file = "mods/waterframes.pw.toml"
-hash = "9846a53a5ee9a09bf9893d331571b14bbc31af97912a7b19f4461563e9d82ab1"
+hash = "5fc97345be61557600a07abb90684471418a08d706fda6da4aac9737dd1f0879"
 metafile = true
 
 [[files]]
 file = "mods/watermedia-binaries.pw.toml"
-hash = "d6c31ccb935f569287685cad418c4904a230b85422bc54fa93f2e682a02ebbf8"
+hash = "19d60abf72f00720fea47bf86b787e4f5a586fbd161793f1a9dd993d6243892f"
 metafile = true
 
 [[files]]
 file = "mods/watermedia.pw.toml"
-hash = "86c9545ed7be1ff6920ac61ee56f7ff8934654083cbd1bc5032089483cbce42d"
+hash = "ac8b1c95e62c54163bcad1c03afa501a68af14356c292f6f89e6479f8e88a60b"
 metafile = true
 
 [[files]]

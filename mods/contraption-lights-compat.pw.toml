@@ -1,13 +1,13 @@
 name = "Contraption Lights Compat"
-filename = "contraption_lights_compat-2.6.0.jar"
+filename = "contraption_lights_compat-2.7.0.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/I6XTt7jm/versions/yM977iMa/contraption_lights_compat-2.6.0.jar"
+url = "https://cdn.modrinth.com/data/I6XTt7jm/versions/p0ZgAXuf/contraption_lights_compat-2.7.0.jar"
 hash-format = "sha512"
-hash = "25b1c9b41777b82bb99cf819a7a0a54b985483470b4f43a2614932f203aa3a9ed040928d54687faaac4b45d91edceda1d23aa00da45ed1e7864bda9fef9f18e0"
+hash = "2d9e9b39e53e6c84462e08c6a4407d6c328a2c99e0f90b0a5a06ad890008afe5dd0e87c1be314977d3336ac2b439a30578641cb2f4089ce7415bb76c67054d97"
 
 [update]
 [update.modrinth]
 mod-id = "I6XTt7jm"
-version = "yM977iMa"
+version = "p0ZgAXuf"

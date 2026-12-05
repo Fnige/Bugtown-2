@@ -1,13 +1,13 @@
 name = "WATERMEDIA: Binaries"
-filename = "watermedia_binaries-3.0.3.jar"
+filename = "watermedia_binaries-3.0.4.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/4997XcoK/versions/AnGvGsnj/watermedia_binaries-3.0.3.jar"
+url = "https://cdn.modrinth.com/data/4997XcoK/versions/1SMre5UN/watermedia_binaries-3.0.4.jar"
 hash-format = "sha512"
-hash = "b19ead82d3fbd0dea0f3df2523c79821a9273c50d7bb2e729cb44a53312a42f32ff330d0398c32e3b07ab1f232019ebbf561fe244bcedfca5e7f7643bcc71a1f"
+hash = "ddbcc16052cf1ae9868b771cecce043a85714a09ad37ceb283c40c0901445fcd4ec19bf8e07356bd199e758d4eea527b1de4b9f4a7d448a276f20097ad0d436f"
 
 [update]
 [update.modrinth]
 mod-id = "4997XcoK"
-version = "AnGvGsnj"
+version = "1SMre5UN"
