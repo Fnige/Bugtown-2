@@ -1,0 +1,3 @@
+#Hose connectors and flexible auger connectors turn into their own physics object when placed.
+#Disable to have them stay attached to whatever they were placed on.
+connectorSelfAssembly = false

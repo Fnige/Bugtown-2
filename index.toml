@@ -25,6 +25,10 @@ file = "config/simpleclouds-client.toml"
 hash = "ce7a8e28b16420db037048a9898e82e90cfe01c4291c6b94cf9412bf268c20ad"
 
 [[files]]
+file = "config/simulatedhoses-common.toml"
+hash = "fa81410738131386b0c565d2b90a467ce0f441d1e52833e5ab24a1f598551519"
+
+[[files]]
 file = "config/unlockedvoidsea-server.toml"
 hash = "a88d36d5e6e7db041063ef2854f6f9da6bdb3c3ae61b7f1abb0fd19975978f3e"
 
