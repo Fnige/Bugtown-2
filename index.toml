@@ -565,11 +565,6 @@ hash = "fe642f391d1da67b5308987fb8ed3f4e1914d92bb181d8c05c6f5635e886b635"
 metafile = true
 
 [[files]]
-file = "mods/create-multiplanar-crafters.pw.toml"
-hash = "e61621adc1cbb64ea6fa07d2df816ca0972efbeddc3bb85f4f42e6fa3db21540"
-metafile = true
-
-[[files]]
 file = "mods/create-nowheel.pw.toml"
 hash = "b5c4217d430af59d3243e8717ad09398864b726272e1ded301f182604d704a45"
 metafile = true
