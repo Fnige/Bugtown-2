@@ -1,0 +1,15 @@
+name = "Simulated-Hoses"
+filename = "simulatedhoses-0.1.8c-beta.jar"
+side = "both"
+
+[download]
+url = "https://github.com/lakeOpossMC/Simulated-Hoses/releases/download/b0.1.8c/simulatedhoses-0.1.8c-beta.jar"
+hash-format = "sha256"
+hash = "e8b6b034cf0404d737b1662588713a6b6377d669ce5b517509425307afaa643b"
+
+[update]
+[update.github]
+branch = "master"
+regex = "^.+(?<!-api|-dev|-dev-preshadow|-sources)\\.jar$"
+slug = "lakeOpossMC/Simulated-Hoses"
+tag = "b0.1.8c"

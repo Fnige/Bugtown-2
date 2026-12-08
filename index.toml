@@ -675,6 +675,11 @@ hash = "5c33ee84c17b3653307605c63a541d0e164fe58ec45dfcfe8e215a3ecf0d6033"
 metafile = true
 
 [[files]]
+file = "mods/deeper-oceans.pw.toml"
+hash = "f796566fc58b6e3ec9cb594a769ba390ef9d1e34574f7f16408a6150ccc0785b"
+metafile = true
+
+[[files]]
 file = "mods/deployer.pw.toml"
 hash = "866ac076b69a26d77b0d245bc1f280eaf14d447f4af12c8dff4018b258b9046f"
 metafile = true
@@ -1089,6 +1094,11 @@ hash = "51e129832b04acd57da470fc41725bad5e101b6a6b1d4901fd8ea7a92b14e13d"
 metafile = true
 
 [[files]]
+file = "mods/lithostitched.pw.toml"
+hash = "3c49abb807e720c647591d5608a00a2349e3b4522736cb094b36c0229781d1f1"
+metafile = true
+
+[[files]]
 file = "mods/lootr.pw.toml"
 hash = "0d3683a8c533e1fb67bf0b1668089a322fc5f594f9610d441657378ab4f64383"
 metafile = true
@@ -1378,8 +1388,8 @@ hash = "d51634fccfc5064d7f60f8863ba9b83c489d8e62e68f5d431f7c9fa7434a4c98"
 metafile = true
 
 [[files]]
-file = "mods/simulatedhoses.pw.toml"
-hash = "692883085734a08247e4ffddf6dca2adb0843fc12307cf6d8f2fd2aede7a765d"
+file = "mods/simulated-hoses.pw.toml"
+hash = "6049583745a60a3a60243026f76a18d1f77583c419b6962f55a11305004091db"
 metafile = true
 
 [[files]]
