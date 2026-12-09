@@ -1,0 +1,13 @@
+name = "Sable Grease"
+filename = "sable_grease-1.21.1-0.2.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "9407a7104c7f47476590e29dc66aeeb5fe80b843"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10127645
+project-id = 1857731

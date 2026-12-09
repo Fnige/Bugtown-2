@@ -535,11 +535,6 @@ hash = "c9506b73dff84761324a0248757ebe255164a8c92f759360a4191e53e6228466"
 metafile = true
 
 [[files]]
-file = "mods/create-lift-n-load.pw.toml"
-hash = "f3349c7034d872a1fbf02dbcb6d8c0f343e45e5647b7c3d4f2eda2a58edf968c"
-metafile = true
-
-[[files]]
 file = "mods/create-lightworks.pw.toml"
 hash = "ea3330185a8a49a705b55695d2b618fc51b749fa011c6de93f19d7ae823e5858"
 metafile = true
@@ -722,11 +717,6 @@ metafile = true
 [[files]]
 file = "mods/dungeons-and-taverns-woodland-mansion-overhaul.pw.toml"
 hash = "7be67fc02758063ad89a6e0dba7451a3347d7ddd7e657263e8a7dd98d289613f"
-metafile = true
-
-[[files]]
-file = "mods/dusty-decorations.pw.toml"
-hash = "3010f91945212a1a20f7db5bcc10ece9ab946e8bfa61daeb575138b582752bc4"
 metafile = true
 
 [[files]]
@@ -1311,6 +1301,11 @@ metafile = true
 [[files]]
 file = "mods/rightclickharvest.pw.toml"
 hash = "bd3ede0049d2d81ea7e6d44504d88328354bf2a60f60dc4a319351c8acf76669"
+metafile = true
+
+[[files]]
+file = "mods/sable-grease.pw.toml"
+hash = "42533c9a7cc13dda7b56ac83d6300364f86d0e9d1db00d6ee71e9ccd6381f50a"
 metafile = true
 
 [[files]]
