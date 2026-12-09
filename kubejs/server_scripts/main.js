@@ -201,7 +201,39 @@ ServerEvents.recipes(event => {
 		event.shapeless(Item.of( 'nomansland:wooden_platform_step', 2),['nomansland:wooden_platform_stairs'])
 
 
+		// add recipe for kubejs:pontoon
+		event.shaped('kubejs:pontoon', [
+			'SWS'
+		],
+		{
+			W: '#minecraft:wool',
+			S: 'create:iron_sheet'
+		})
 
+
+		// add recipe for kubejs:dumbell
+		event.shaped('kubejs:dumbell', [
+			'III',
+		],
+		{
+			I: 'slag:cast_iron_ingot'
+		})
+
+
+		// add recipe for kubejs:counterweight_20
+		event.shaped('kubejs:counterweight_20', [
+			'III',
+			'IBI',
+			'III'
+		],
+		{
+			I: 'slag:cast_iron_ingot',
+			B: 'slag:cast_iron_block'
+		})
+
+
+		// add recipe for kubejs:counterweight_40
+		event.shapeless('kubejs:counterweight_40', ['kubejs:counterweight_20','kubejs:counterweight_20'])
 })
 
 
