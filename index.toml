@@ -5,12 +5,12 @@ file = "config/asynclogger.toml"
 hash = "62a6005ca41d29343dcf02933f74707773492157d32867e60bd366d568dc62ec"
 
 [[files]]
-file = "config/config.toml"
-hash = "b6917b7da1405519de4ba32e71f1c8879a6208bc0e4f4841254685a140097e48"
-
-[[files]]
 file = "config/createbiggervaults-common.toml"
 hash = "ec0f77060a6d6fd4ae330a109367262ddc0ac6f786ccd811a2353686b4b2f484"
+
+[[files]]
+file = "config/misctweaks/config.toml"
+hash = "c5d670a55192cb0d2e4c88a3341c3baec06967581c54620d21c55de5b809d5a0"
 
 [[files]]
 file = "config/openloader/data/figuracombat_datapack.zip"
@@ -1190,7 +1190,7 @@ metafile = true
 
 [[files]]
 file = "mods/misctweaks.pw.toml"
-hash = "6566a7d2294f0c140b9a3b06e5207a787360ef1dc415adc1f9b44c2dbe01c067"
+hash = "65dd2d85f2f0933a5bec519d66750010e5d240a718849e7dd6fe33b1c60a4e38"
 metafile = true
 
 [[files]]

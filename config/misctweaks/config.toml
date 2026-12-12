@@ -25,7 +25,7 @@ craftableSaddleBackport = true
 [stableBlockDrops]
 noRandomHorizontalMovement = true
 alwaysSpawnDropInBlockCenter = true
-flingTowardsPlayer = false
+flingTowardsPlayer = true
 requireCrouchForFling = true
 flingMaxRange = 5.0
 
