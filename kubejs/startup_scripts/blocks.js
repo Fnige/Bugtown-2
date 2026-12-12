@@ -1,0 +1,32 @@
+StartupEvents.registry('block', e => {
+    // counterweights
+    e.create('dumbell', 'slab')
+        .soundType('metal')
+        .hardness(5).resistance(50)
+        .tagBlock('minecraft:mineable/pickaxe')
+        .tagBlock('minecraft:needs_iron_tool').requiresTool(true)
+        .fullBlock(true)
+
+    e.create('counterweight_20')
+        .displayName('20kpg Counterweight')
+        .soundType('metal')
+        .hardness(15).resistance(100)
+        .tagBlock('minecraft:mineable/pickaxe')
+        .tagBlock('minecraft:needs_iron_tool').requiresTool(true)
+        .fullBlock(true)
+
+    e.create('counterweight_40')
+        .displayName('40kpg Counterweight')
+        .soundType('metal')
+        .hardness(30).resistance(100)
+        .tagBlock('minecraft:mineable/pickaxe')
+        .tagBlock('minecraft:needs_iron_tool').requiresTool(true)
+        .fullBlock(true)
+
+    e.create('pontoon')
+        .soundType('wood')
+        .hardness(3).resistance(2)
+        .tagBlock('minecraft:mineable/axe')
+        .tagBlock('minecraft:needs_iron_tool').requiresTool(true)
+        .fullBlock(true)
+})

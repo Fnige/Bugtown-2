@@ -37,8 +37,68 @@ file = "kubejs/README.txt"
 hash = "989f3737ae4621b8ff6730bce4cbeeee756921e7e510e0c281c8a350501d98af"
 
 [[files]]
+file = "kubejs/assets/kubejs/models/block/counterweight_20.json"
+hash = "2567045db156e3242d15056a314c778ece3074eb6900bd8bac7d49200145275b"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/block/counterweight_40.json"
+hash = "fb91ba07600dd40fefebcbb2c13a230a1e98ff3375b008d87a9b5c60a6146bac"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/block/dumbell.json"
+hash = "272826fa7f9f99b5c16ac533343b0ed78ac04b562ef9a2b5577412b1c81ae2e6"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/block/dumbell_double.json"
+hash = "0909761bdf5cd54bb8b369e332cc27512db3d2c222431e67677a4bad8cf57938"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/block/dumbell_top.json"
+hash = "b9062264c1b4cf703c1fd9c3904f0ee67204091d8833e1185864a182be49c915"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/block/pontoon.json"
+hash = "7a65540773e7a8e78fe90c2e64f7fa629c4055cba9f95f4471cddf53749815e8"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/counterweight/dumbell_side.png"
+hash = "127fc7872590974bbacfb02d53072dbe2d2cffcde4e46bb6edd5cf6406efd8df"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/counterweight/dumbell_top.png"
+hash = "c1d0ea42c4ec957d0dd0dcbd28fc53f0ecb5d684578ce8f170664181515f0c43"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/counterweight/weight_large.png"
+hash = "5ae626e86f7e6cb754d75bd09ee96bcb985cdbc099b235bbe2e7d4455bff696c"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/counterweight/weight_mid.png"
+hash = "62e00ba6a7167dab70aa49759a0648bfd9cbd1291cfb0d31588f1cae1ffba9e3"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/counterweight/weight_small.png"
+hash = "ca3f41c45daafcf451b948f71423f6a67549190fd79f64483207d6585f888e0a"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/counterweight/weight_top.png"
+hash = "c2c695f7579c7d48f8e7aeb2a5e92f60d498bc1fb38a134684df724350008518"
+
+[[files]]
 file = "kubejs/assets/kubejs/textures/block/example_block.png"
 hash = "783d78bd1ee61d3b32273670dff9d82c34cd74c5ae899a10f104f473828d5bbc"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/pontoon_bottom.png"
+hash = "146c1f1e372d1b1c5a53f84f3929bd960b95625b775ce62b9ef23e3614492fc2"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/pontoon_side.png"
+hash = "639bd667c7c5dae5e0eda5918b2fd60b36a84491c2703749ec96ee5336420cad"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/pontoon_top.png"
+hash = "b3b2314bf0069adb8b955a95bcc4db1231f6ba420102b1c9a51a266cb8c9eb1b"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/example_item.png"
@@ -65,8 +125,28 @@ file = "kubejs/config/web_server.json"
 hash = "9108ac216ea6898e165dd77c2e613d0b093a33bf660a2b1ee92d67019235cd68"
 
 [[files]]
+file = "kubejs/data/sable/physics_block_properties/dumbell.json"
+hash = "a6039cb20a167566173211768fcaa92508aee9f8f5196c2ab1b83e1df61096b9"
+
+[[files]]
+file = "kubejs/data/sable/physics_block_properties/pontoon.json"
+hash = "4c9174136f3122a5bf60532e1b3ddaf4d2097c9547ebff4c9b3965751fec9db6"
+
+[[files]]
+file = "kubejs/data/sable/physics_block_properties/weight20.json"
+hash = "4dc8288306befe7e1311693a033294bb64800f6fbb81b0210d6b78f8daab3a58"
+
+[[files]]
+file = "kubejs/data/sable/physics_block_properties/weight40.json"
+hash = "7560024c6fc0485a2afdc43c1faf7f6ac08f8d2798ba83526b2ef8023f7abc20"
+
+[[files]]
 file = "kubejs/server_scripts/main.js"
-hash = "f2b3b7f2749c340017699c7aad2a338f8baf1cf3ecd1540f9849fb90ec33c218"
+hash = "f213b9510532e35fb194f76baa0308347fa4c4ccfdc21dce4ff4e9e70b04de11"
+
+[[files]]
+file = "kubejs/startup_scripts/blocks.js"
+hash = "52ee73f45a76c28515b08272303d63cef107f60e24c10a0e7342b865e8a8e630"
 
 [[files]]
 file = "kubejs/startup_scripts/main.js"

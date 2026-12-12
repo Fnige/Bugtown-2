@@ -1,0 +1,8 @@
+{
+  "selector": "kubejs:pontoon",
+
+  "properties": {
+    "sable:volume": 15,
+	"sable:mass": 2
+  }
+}
